@@ -152,9 +152,9 @@ footer a{color:var(--muted)}
       <span class="eyebrow" data-i18n="eyebrow">Toutes installables via HACS / Marketplace</span>
       <h1 data-i18n="h1">Projets Home Assistant</h1>
       <p class="sub" data-i18n="sub">Intégrations et cartes Lovelace par Akoonet</p>
-      <p class="lead" data-i18n="lead">Des intégrations configurables depuis l'interface, documentées en français et en anglais, testées avant chaque version. Volets, éclairage, chauffage, alarme, carburant, télévision… et une créature-maison à faire vivre.</p>
+      <p class="lead" data-i18n="lead">Des intégrations configurables depuis l'interface, documentées en français et en anglais, testées avant chaque version. Volets, éclairage, chauffage, alarme, carburant, télévision, horaires de messes… et une créature-maison à faire vivre.</p>
       <div class="stats">
-        <div class="stat"><b>7</b><span data-i18n="statInt">intégrations</span></div>
+        <div class="stat"><b>8</b><span data-i18n="statInt">intégrations</span></div>
         <div class="stat"><b>7</b><span data-i18n="statCards">cartes Lovelace</span></div>
         <div class="stat"><b>8</b><span data-i18n="statHacs">HACS Default</span></div>
         <div class="stat"><b>FR · EN</b><span data-i18n="statLang">documentation</span></div>
@@ -166,7 +166,7 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="row">
         <div class="tabs" role="group" aria-label="Catégories">
-          <button class="tab" data-filter="all" aria-pressed="true"><span data-i18n="tabAll">Tous</span><small>8</small></button>
+          <button class="tab" data-filter="all" aria-pressed="true"><span data-i18n="tabAll">Tous</span><small>9</small></button>
           <button class="tab" data-filter="volets" aria-pressed="false"><span data-i18n="catVolets">Volets</span><small>2</small></button>
           <button class="tab" data-filter="lumieres" aria-pressed="false"><span data-i18n="catLights">Éclairage et présence</span><small>1</small></button>
           <button class="tab" data-filter="chauffage" aria-pressed="false"><span data-i18n="catHeat">Chauffage</span><small>1</small></button>
@@ -174,6 +174,7 @@ footer a{color:var(--muted)}
           <button class="tab" data-filter="voiture" aria-pressed="false"><span data-i18n="catCar">Voiture</span><small>1</small></button>
           <button class="tab" data-filter="tv" aria-pressed="false"><span data-i18n="catTv">Télévision</span><small>1</small></button>
           <button class="tab" data-filter="loisirs" aria-pressed="false"><span data-i18n="catFun">Loisirs</span><small>1</small></button>
+          <button class="tab" data-filter="paroisse" aria-pressed="false"><span data-i18n="catParish">Paroisse</span><small>1</small></button>
         </div>
         <label class="search">
           <input id="q" type="search" placeholder="Rechercher un projet" data-i18n-ph="search" autocomplete="off">
@@ -306,10 +307,24 @@ footer a{color:var(--muted)}
             <div class="meta"><span class="hacs def">HACS Default</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/domogotchi?label=&amp;color=41BDF5"><span class="chip">HA 2025.1.0+</span></div>
           </div>
         </article>
+        <article class="card" data-cat="paroisse" data-text="messes info messes.info horaires messe mass times paroisse parish église church calendrier calendar">
+          <div class="shot"><img alt="" style="object-fit:contain;padding:28px;box-sizing:border-box" src="https://raw.githubusercontent.com/akoonet-homeassistant/messes-info/main/custom_components/messesinfo/brand/icon@2x.png"></div>
+          <div class="body">
+            <div class="head">
+              <img src="https://raw.githubusercontent.com/akoonet-homeassistant/messes-info/main/custom_components/messesinfo/brand/icon.png" alt="">
+              <div><span class="cat-label" data-i18n="catParish">Paroisse</span> <span class="type" data-i18n="typeInt">Intégration</span><h3><a href="https://github.com/akoonet-homeassistant/messes-info">Messes Info</a></h3></div>
+            </div>
+            <p class="desc" data-i18n="dMesses">Les horaires de messes de messes.info dans Home Assistant : ceux de votre paroisse, ou des paroisses autour d'une personne, mis à jour quand elle se déplace. Calendrier, prochaine messe, messe du dimanche, capteurs « Messe 1 » à « Messe N » et « Messe de 18h30 » pour les badges et les automatisations.</p>
+            <p class="note" data-i18n="nMesses">Intégration non officielle. Position arrondie à environ 100 m avant envoi.</p>
+            <div class="actions"><a class="btn primary" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=akoonet-homeassistant&amp;repository=messes-info&amp;category=integration" data-i18n="add">Ajouter via HACS / Marketplace</a></div>
+            <div class="meta"><span class="hacs cus">HACS Custom</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/messes-info?label=&amp;color=41BDF5"><span class="chip">HA 2025.2.0+</span></div>
+          </div>
+        </article>
       </div>
     </section>
 
     <p class="note legend"><span class="hacs def">HACS Default</span> <span data-i18n="legDefault">dans les dépôts HACS / Marketplace par défaut : recherchez-le par son nom.</span></p>
+    <p class="note legend"><span class="hacs cus">HACS Custom</span> <span data-i18n="legCustom">à ajouter comme dépôt personnalisé : le bouton « Ajouter via HACS / Marketplace » le fait pour vous.</span></p>
 
     <p class="empty" id="empty" data-i18n="empty">Aucun projet ne correspond à cette recherche.</p>
 
@@ -358,10 +373,10 @@ footer a{color:var(--muted)}
   var EN = {
     skip: "Skip to content", site: "Website", eyebrow: "All installable through HACS / Marketplace",
     h1: "Home Assistant projects", sub: "Integrations and Lovelace cards by Akoonet",
-    lead: "Integrations configured from the UI, documented in French and English, tested before every release. Shutters, lighting, heating, alarm, fuel, TV… and a house creature to look after.",
+    lead: "Integrations configured from the UI, documented in French and English, tested before every release. Shutters, lighting, heating, alarm, fuel, TV, mass times… and a house creature to look after.",
     statInt: "integrations", statCards: "Lovelace cards", statHacs: "HACS Default", statLang: "documentation",
     tabAll: "All", search: "Search a project",
-    catVolets: "Shutters", catLights: "Lighting and presence", catHeat: "Heating", catAlarm: "Alarm", catCar: "Car", catTv: "TV", catFun: "Fun",
+    catVolets: "Shutters", catLights: "Lighting and presence", catHeat: "Heating", catAlarm: "Alarm", catCar: "Car", catTv: "TV", catFun: "Fun", catParish: "Parish",
     typeBoth: "Integration + card", typeInt: "Integration", typeCard: "Card", hacsPending: "HACS Default pending", add: "Add via HACS / Marketplace",
     dVolets: "Protects your home from the heat by driving shutters from the sun, temperatures and occupants' activity, with a graphical management panel. No YAML to write.",
     dCalyps: "Controls Profalux Neosol 868 roller shutters through the Calyps'HOME / Avidsen cloud, with the mobile app credentials. Position is estimated by timing.",
@@ -372,6 +387,9 @@ footer a{color:var(--muted)}
     dAlarm: "Runs actions when the alarm is armed or disarmed, entity by entity: close a shutter if a window is open, close the garage, turn lights off, start presence simulation, trigger the alarm on intrusion, then restore the original state on disarming.",
     nAlarm: "3-step wizard, result check, card to arm / disarm.",
     legDefault: "in the HACS / Marketplace default repositories: just search for its name.",
+    legCustom: "to add as a custom repository: the \u201cAdd via HACS / Marketplace\u201d button does it for you.",
+    dMesses: "Mass times from messes.info (France) in Home Assistant: your parish's, or the parishes around a person, refreshed when they move. Calendar, next mass, Sunday mass, \u201cMass 1\u201d to \u201cMass N\u201d and \u201cMass at 18h30\u201d sensors for badges and automations.",
+    nMesses: "Unofficial integration. Location rounded to about 100 m before being sent.",
     dFuel: "Fuel stations around your car, on a map and in a list: price, distance, last update, cheapest in green. Click a station to centre the map on it.",
     nFuel: "Requires the Prix Carburant integration (France).",
     dPvr: "Records TV guide programs on the Freebox, straight from a program sheet: adjustable end time (even past midnight), margins, weekly repeat. Pause, stop and cancel recordings. A card shows what is on now and on the coming nights, and the recordings as posters.",

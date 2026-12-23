@@ -152,10 +152,10 @@ footer a{color:var(--muted)}
       <span class="eyebrow" data-i18n="eyebrow">Toutes installables via HACS / Marketplace</span>
       <h1 data-i18n="h1">Projets Home Assistant</h1>
       <p class="sub" data-i18n="sub">Intégrations et cartes Lovelace par Akoonet</p>
-      <p class="lead" data-i18n="lead">Des intégrations configurables depuis l'interface, documentées en français et en anglais, testées avant chaque version. Volets, éclairage, chauffage, alarme, carburant, télévision, horaires de messes… et une créature-maison à faire vivre.</p>
+      <p class="lead" data-i18n="lead">Des intégrations configurables depuis l'interface, documentées en français et en anglais, testées avant chaque version. Volets, éclairage, chauffage, alarme, mode absence, carburant, télévision, horaires de messes… et une créature-maison à faire vivre.</p>
       <div class="stats">
-        <div class="stat"><b>8</b><span data-i18n="statInt">intégrations</span></div>
-        <div class="stat"><b>7</b><span data-i18n="statCards">cartes Lovelace</span></div>
+        <div class="stat"><b>9</b><span data-i18n="statInt">intégrations</span></div>
+        <div class="stat"><b>8</b><span data-i18n="statCards">cartes Lovelace</span></div>
         <div class="stat"><b>9</b><span data-i18n="statHacs">HACS Default</span></div>
         <div class="stat"><b>FR · EN</b><span data-i18n="statLang">documentation</span></div>
       </div>
@@ -166,11 +166,11 @@ footer a{color:var(--muted)}
     <div class="wrap">
       <div class="row">
         <div class="tabs" role="group" aria-label="Catégories">
-          <button class="tab" data-filter="all" aria-pressed="true"><span data-i18n="tabAll">Tous</span><small>9</small></button>
+          <button class="tab" data-filter="all" aria-pressed="true"><span data-i18n="tabAll">Tous</span><small>10</small></button>
           <button class="tab" data-filter="volets" aria-pressed="false"><span data-i18n="catVolets">Volets</span><small>2</small></button>
           <button class="tab" data-filter="lumieres" aria-pressed="false"><span data-i18n="catLights">Éclairage et présence</span><small>1</small></button>
           <button class="tab" data-filter="chauffage" aria-pressed="false"><span data-i18n="catHeat">Chauffage</span><small>1</small></button>
-          <button class="tab" data-filter="alarme" aria-pressed="false"><span data-i18n="catAlarm">Alarme</span><small>1</small></button>
+          <button class="tab" data-filter="alarme" aria-pressed="false"><span data-i18n="catAlarm">Alarme et absence</span><small>2</small></button>
           <button class="tab" data-filter="voiture" aria-pressed="false"><span data-i18n="catCar">Voiture</span><small>1</small></button>
           <button class="tab" data-filter="tv" aria-pressed="false"><span data-i18n="catTv">Télévision</span><small>1</small></button>
           <button class="tab" data-filter="loisirs" aria-pressed="false"><span data-i18n="catFun">Loisirs</span><small>1</small></button>
@@ -249,12 +249,26 @@ footer a{color:var(--muted)}
           <div class="body">
             <div class="head">
               <img src="https://raw.githubusercontent.com/akoonet-homeassistant/protocole_alarme/main/custom_components/protocole_alarme/brand/icon.png" alt="">
-              <div><span class="cat-label" data-i18n="catAlarm">Alarme</span> <span class="type" data-i18n="typeBoth">Intégration + carte</span><h3><a href="https://github.com/akoonet-homeassistant/protocole_alarme">Protocole Alarme</a></h3></div>
+              <div><span class="cat-label" data-i18n="catAlarm">Alarme et absence</span> <span class="type" data-i18n="typeBoth">Intégration + carte</span><h3><a href="https://github.com/akoonet-homeassistant/protocole_alarme">Protocole Alarme</a></h3></div>
             </div>
             <p class="desc" data-i18n="dAlarm">Exécute des actions à l'armement et au désarmement de l'alarme, entité par entité : fermer un volet si une fenêtre est ouverte, fermer le garage, éteindre les lumières, lancer la simulation de présence, déclencher l'alarme en cas d'intrusion, puis remettre l'état d'origine au désarmement.</p>
             <p class="note" data-i18n="nAlarm">Assistant en 3 étapes, vérification du résultat, carte pour armer / désarmer.</p>
             <div class="actions"><a class="btn primary" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=akoonet-homeassistant&amp;repository=protocole_alarme&amp;category=integration" data-i18n="add">Ajouter via HACS / Marketplace</a></div>
             <div class="meta"><span class="hacs def">HACS Default</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/protocole_alarme?label=&amp;color=41BDF5"><span class="chip">HA 2024.12.0+</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="alarme" data-text="protocole absent absence away vacances congés holidays vacation pause retour return chauffage heating cumulus water heater volets shutters présence presence">
+          <div class="shot"><img alt="" style="object-position:left center" src="https://raw.githubusercontent.com/akoonet-homeassistant/Protocole_Absent/main/docs/screenshots/cartes.png"></div>
+          <div class="body">
+            <div class="head">
+              <img src="https://raw.githubusercontent.com/akoonet-homeassistant/Protocole_Absent/main/custom_components/protocole_absent/brand/icon.png" alt="">
+              <div><span class="cat-label" data-i18n="catAlarm">Alarme et absence</span> <span class="type" data-i18n="typeBoth">Intégration + carte</span><h3><a href="https://github.com/akoonet-homeassistant/Protocole_Absent">Protocole Absent</a></h3></div>
+            </div>
+            <p class="desc" data-i18n="dAbsent">Met la maison en pause pendant les congés et la réveille avant le retour : lumières, prises, Wi-Fi invité, chauffage, cumulus, volets et automatisations qui rallumeraient tout, puis tout est remis comme avant.</p>
+            <p class="note" data-i18n="nAbsent">Remises anticipées (chauffage quelques heures avant, cumulus la veille), retour à la date prévue ou à votre arrivée, résumé du séjour. Fonctionne avec Protocole Alarme, Lights Simulator et Volets Intelligents.</p>
+            <div class="actions"><a class="btn primary" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=akoonet-homeassistant&amp;repository=Protocole_Absent&amp;category=integration" data-i18n="add">Ajouter via HACS / Marketplace</a></div>
+            <div class="meta"><span class="hacs cus">HACS Custom</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/Protocole_Absent?label=&amp;color=41BDF5"><span class="chip">HA 2024.12.0+</span></div>
           </div>
         </article>
 
@@ -324,6 +338,7 @@ footer a{color:var(--muted)}
     </section>
 
     <p class="note legend"><span class="hacs def">HACS Default</span> <span data-i18n="legDefault">dans les dépôts HACS / Marketplace par défaut : recherchez-le par son nom.</span></p>
+    <p class="note legend"><span class="hacs cus">HACS Custom</span> <span data-i18n="legCustom">à ajouter comme dépôt personnalisé : le bouton « Ajouter via HACS / Marketplace » le fait pour vous.</span></p>
 
     <p class="empty" id="empty" data-i18n="empty">Aucun projet ne correspond à cette recherche.</p>
 
@@ -372,10 +387,10 @@ footer a{color:var(--muted)}
   var EN = {
     skip: "Skip to content", site: "Website", eyebrow: "All installable through HACS / Marketplace",
     h1: "Home Assistant projects", sub: "Integrations and Lovelace cards by Akoonet",
-    lead: "Integrations configured from the UI, documented in French and English, tested before every release. Shutters, lighting, heating, alarm, fuel, TV, mass times… and a house creature to look after.",
+    lead: "Integrations configured from the UI, documented in French and English, tested before every release. Shutters, lighting, heating, alarm, away mode, fuel, TV, mass times… and a house creature to look after.",
     statInt: "integrations", statCards: "Lovelace cards", statHacs: "HACS Default", statLang: "documentation",
     tabAll: "All", search: "Search a project",
-    catVolets: "Shutters", catLights: "Lighting and presence", catHeat: "Heating", catAlarm: "Alarm", catCar: "Car", catTv: "TV", catFun: "Fun", catParish: "Parish",
+    catVolets: "Shutters", catLights: "Lighting and presence", catHeat: "Heating", catAlarm: "Alarm and away", catCar: "Car", catTv: "TV", catFun: "Fun", catParish: "Parish",
     typeBoth: "Integration + card", typeInt: "Integration", typeCard: "Card", hacsPending: "HACS Default pending", add: "Add via HACS / Marketplace",
     dVolets: "Protects your home from the heat by driving shutters from the sun, temperatures and occupants' activity, with a graphical management panel. No YAML to write.",
     dCalyps: "Controls Profalux Neosol 868 roller shutters through the Calyps'HOME / Avidsen cloud, with the mobile app credentials. Position is estimated by timing.",
@@ -385,6 +400,9 @@ footer a{color:var(--muted)}
     nEdil: "One-click ESP32 firmware:", nEdilLink: "firmware page",
     dAlarm: "Runs actions when the alarm is armed or disarmed, entity by entity: close a shutter if a window is open, close the garage, turn lights off, start presence simulation, trigger the alarm on intrusion, then restore the original state on disarming.",
     nAlarm: "3-step wizard, result check, card to arm / disarm.",
+    dAbsent: "Puts the house on pause while you are away and wakes it up before you come back: lights, plugs, guest Wi-Fi, heating, water heater, shutters and the automations that would turn everything back on, then everything is restored.",
+    nAbsent: "Early restarts (heating a few hours before, water heater the day before), return on the planned date or when you arrive, stay summary. Works with Protocole Alarme, Lights Simulator and Volets Intelligents.",
+    legCustom: "to add as a custom repository: the \u201cAdd via HACS / Marketplace\u201d button does it for you.",
     legDefault: "in the HACS / Marketplace default repositories: just search for its name.",
     dMesses: "Mass times from messes.info (France) in Home Assistant: your parish's, or the parishes around a person, refreshed when they move. Calendar, next mass, Sunday mass, \u201cMass 1\u201d to \u201cMass N\u201d and \u201cMass at 18h30\u201d sensors for badges and automations.",
     nMesses: "Unofficial integration. Location rounded to about 100 m before being sent.",

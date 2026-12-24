@@ -115,6 +115,8 @@ section.cat h2 small{font-size:14px;color:var(--faint);font-weight:500}
 .help a{display:block;text-decoration:none;color:var(--text)}
 .help a:hover .panel{border-color:var(--faint)}
 .help p{margin:0;color:var(--muted);font-size:15px}
+.warn p{margin:0;color:var(--muted)}
+.warn p+p{margin-top:10px}
 footer{margin-top:64px;border-top:1px solid var(--border);padding:28px 0 40px;color:var(--faint);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 footer a{color:var(--muted)}
@@ -377,13 +379,20 @@ footer a{color:var(--muted)}
         <a href="https://github.com/akoonet-homeassistant"><div class="panel"><h3 data-i18n="prTitle">Contribuer</h3><p data-i18n="prText">Les pull requests sont les bienvenues : forkez, créez une branche, décrivez la modification.</p></div></a>
       </div>
     </section>
+    <section class="block" id="avertissement">
+      <h2 data-i18n="warnTitle">Avertissement</h2>
+      <div class="panel warn">
+        <p data-i18n="warn1">Ces projets sont gratuits et fournis « tels quels », sans aucune garantie : vous les utilisez à vos risques et périls. L'auteur dégage toute responsabilité en cas de bug, de panne, de perte de données ou de tout autre dommage lié à leur utilisation.</p>
+        <p data-i18n="warn2">Certains pilotent de vrais équipements (poêle, volets, alarme, chauffage). Ils ne remplacent ni leurs sécurités, ni leur entretien. Faites une sauvegarde de Home Assistant avant l'installation, testez en étant présent et lisez l'avertissement du projet sur GitHub.</p>
+      </div>
+    </section>
   </div>
 </main>
 
 <footer>
   <div class="wrap">
     <span>© 2026 <a href="https://www.akoonet.com">Akoonet</a> · <span data-i18n="free">Projets gratuits et open source</span></span>
-    <span data-i18n="disclaimer">Non affilié à Home Assistant ni aux marques citées.</span>
+    <span data-i18n="disclaimer">Projets indépendants, non affiliés à Home Assistant ni aux marques citées, et ni approuvés ni soutenus par elles.</span>
   </div>
 </footer>
 
@@ -422,7 +431,10 @@ footer a{color:var(--muted)}
     helpTitle: "Want to help?", bugTitle: "Report a bug", bugText: "Open an issue in the relevant repository, with your Home Assistant version and logs.",
     ideaTitle: "Suggest an idea", ideaText: "Missing a feature? Describe it in an issue on the project.",
     prTitle: "Contribute", prText: "Pull requests are welcome: fork, create a branch, describe your change.",
-    free: "Free and open source projects", disclaimer: "Not affiliated with Home Assistant or the brands mentioned."
+    free: "Free and open source projects", disclaimer: "Independent projects, not affiliated with, endorsed by or supported by Home Assistant or the brands mentioned.",
+    warnTitle: "Disclaimer",
+    warn1: "These projects are free and provided \"as is\", without any warranty: you use them at your own risk. The author accepts no liability for any bug, failure, data loss or other damage related to their use.",
+    warn2: "Some of them control real equipment (stove, shutters, alarm, heating). They do not replace its safety devices or its maintenance. Back up Home Assistant before installing, test while you are at home and read the project's disclaimer on GitHub."
   };
   var FR = {};
   document.querySelectorAll("[data-i18n]").forEach(function (el) { FR[el.dataset.i18n] = el.textContent; });

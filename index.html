@@ -207,17 +207,17 @@ footer a{color:var(--muted)}
           </div>
         </article>
 
-        <article class="card" data-cat="volets" data-text="calypshome calyps'home avidsen profalux neosol 868 cloud volets roulants shutters">
+        <article class="card" data-cat="volets" data-text="calypshome calyps'home avidsen profalux neosol 868 local cloud clé usb dongle volets roulants shutters">
           <div class="shot"><img alt="" src="https://raw.githubusercontent.com/akoonet-homeassistant/Calypshome-ha/main/images/device-detail.png"></div>
           <div class="body">
             <div class="head">
               <img src="https://raw.githubusercontent.com/akoonet-homeassistant/Calypshome-ha/main/custom_components/calypshome/brand/icon.png" alt="">
-              <div><span class="cat-label" data-i18n="catVolets">Volets</span> <span class="type" data-i18n="typeInt">Intégration</span><h3><a href="https://github.com/akoonet-homeassistant/Calypshome-ha">Calyps'HOME (Avidsen Cloud)</a></h3></div>
+              <div><span class="cat-label" data-i18n="catVolets">Volets</span> <span class="type" data-i18n="typeInt">Intégration</span><h3><a href="https://github.com/akoonet-homeassistant/Calypshome-ha" data-i18n="tCalyps">Calyps'HOME (local ou cloud)</a></h3></div>
             </div>
-            <p class="desc" data-i18n="dCalyps">Pilote les volets roulants Profalux Neosol 868 via le cloud Calyps'HOME / Avidsen, avec les identifiants de l'application mobile. La position est estimée par minuterie.</p>
+            <p class="desc" data-i18n="dCalyps">Pilote les volets roulants Profalux Neosol 868 au choix en local, avec la clé USB radio 868 MHz (sans internet, ni box, ni compte), ou via le cloud Calyps'HOME / Avidsen. La position est estimée par minuterie.</p>
             <p class="note" data-i18n="nCalyps">Fonctionne avec Volets Intelligents.</p>
             <div class="actions"><a class="btn primary" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=akoonet-homeassistant&amp;repository=Calypshome-ha&amp;category=integration" data-i18n="add">Ajouter via HACS / Marketplace</a></div>
-            <div class="meta"><span class="hacs def">HACS Default</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/Calypshome-ha?label=&amp;color=41BDF5"><span class="chip">HA 2024.11.0+</span></div>
+            <div class="meta"><span class="hacs def">HACS Default</span><img alt="release" src="https://img.shields.io/github/v/release/akoonet-homeassistant/Calypshome-ha?label=&amp;color=41BDF5"><span class="chip">HA 2025.2.0+</span></div>
           </div>
         </article>
 
@@ -407,7 +407,8 @@ footer a{color:var(--muted)}
     catVolets: "Shutters", catLights: "Lighting and presence", catHeat: "Heating", catAlarm: "Alarm and away", catCar: "Car", catTv: "TV", catFun: "Fun", catParish: "Parish",
     typeBoth: "Integration + card", typeInt: "Integration", typeCard: "Card", hacsPending: "HACS Default pending", add: "Add via HACS / Marketplace",
     dVolets: "Protects your home from the heat by driving shutters from the sun, temperatures and occupants' activity, with a graphical management panel. No YAML to write.",
-    dCalyps: "Controls Profalux Neosol 868 roller shutters through the Calyps'HOME / Avidsen cloud, with the mobile app credentials. Position is estimated by timing.",
+    tCalyps: "Calyps'HOME (local or cloud)",
+    dCalyps: "Controls Profalux Neosol 868 roller shutters, either locally with the 868 MHz USB dongle (no internet, box or account) or through the Calyps'HOME / Avidsen cloud. Position is estimated by timing.",
     nCalyps: "Works with Volets Intelligents.",
     dLights: "Presence simulation: when the house is empty, it randomly switches your lamps on and off in the evening and morning. Triggered by the alarm or by people being away.",
     dEdil: "Scheduling and control of an Edilkamin pellet stove driven by an ESP32 over Bluetooth / MQTT, with a backup schedule if Home Assistant stops.",
